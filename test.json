@@ -1,0 +1,11 @@
+{
+  "project": "Football Tirs Stats",
+  "status": "OK",
+  "test": true,
+  "player": {
+    "name": "Joueur fictif",
+    "matches": 10,
+    "shots_on_target": 24,
+    "streak": 8
+  }
+}
